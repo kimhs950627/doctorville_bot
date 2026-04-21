@@ -1,0 +1,11 @@
+{
+  "doctorville_user_id": "your_doctorville_id",
+  "doctorville_user_pw": "your_doctorville_password",
+  "hmp_user_id": "your_hmp_id",
+  "hmp_user_pw": "your_hmp_password",
+  "check_interval": 1200,
+  "survey_delay_minutes": 10,
+  "log_file": "doctorville_bot.log",
+  "history_file": "applied_history.txt",
+  "live_history_file": "live_history.json"
+}
